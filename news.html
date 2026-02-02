@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My News Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Welcome to My News Portal</h1>
+        <nav>
+            <button onclick="filterNews('all')">All</button>
+            <button onclick="filterNews('politics')">Politics</button>
+            <button onclick="filterNews('sports')">Sports</button>
+            <button onclick="filterNews('tech')">Tech</button>
+        </nav>
+    </header>
+    
+    <main>
+        <section id="news-articles">
+            
+            <article class="news-item politics">
+                <h2>Political Update</h2>
+                <p>Breaking news on upcoming election in Nepal..</p>
+                <small>Published: Oct 10, 2025</small>
+            </article>
+            <article class="news-item sports">
+                <h2>Sports Highlight</h2>
+                <p>WRC game results...</p>
+                <small>Published: Oct 9, 2025</small>
+            </article>
+            <article class="news-item tech">
+                <h2>Tech Innovation</h2>
+                <p>New flying gadget released...</p>
+                <small>Published: Oct 8, 2025</small>
+            </article>
+            
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 My News Portal. All rights reserved.</p>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
